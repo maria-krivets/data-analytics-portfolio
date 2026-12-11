@@ -12,7 +12,7 @@ base_url = "http://books.toscrape.com/catalogue/page-{}.html"
 data = []
 total_pages = 50  # Мы знаем, что там 50 страниц
 
-print("Начинаем сбор данных...")
+print("Начинаем сбор данных")
 
 for page in range(1, total_pages + 1):
     url = base_url.format(page)
@@ -38,4 +38,4 @@ for page in range(1, total_pages + 1):
 df = pd.DataFrame(data)
 df.to_csv('books_all.csv', index=False)
 
-print(f"Готово! Собрано {len(data)} книг. Файл books_all.csv создан.")
+print(f"Собрано {len(data)} книг. Файл books_all.csv создан.")
