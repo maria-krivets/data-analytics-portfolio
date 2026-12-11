@@ -29,3 +29,6 @@
 * `books_all.csv` - итоговый датасет.
 * `rating_distribution.png` - график распределения рейтингов.
 * `price_vs_rating.png` - график зависимости цены от рейтинга.
+
+* ## Интерактивный отчет
+* [Jupyter Notebook с анализом](books_analysis.ipynb)
