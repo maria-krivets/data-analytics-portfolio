@@ -5,7 +5,7 @@ import pandas as pd
 # 1. Загружаем данные
 df = pd.read_csv('books_all.csv')
 
-print("=== ОБЩАЯ СТАТИСТИКА ===")
+print("Общая статистика")
 print(f"Всего книг: {len(df)}")
 
 # Очищаем цену от значка фунта и переводим в число с плавающей точкой
@@ -15,11 +15,11 @@ print(f"Средняя цена: £{df['price'].mean():.2f}")
 print(f"Самая дорогая книга: {df.loc[df['price'].idxmax(), 'title']} (£{df['price'].max():.2f})")
 print(f"Самая дешевая книга: {df.loc[df['price'].idxmin(), 'title']} (£{df['price'].min():.2f})")
 
-print("\n=== РАСПРЕДЕЛЕНИЕ ПО РЕЙТИНГУ ===")
+print("\nраспределение по рейтингу")
 rating_counts = df['rating'].value_counts()
 print(rating_counts)
 
-print("\n=== ТОП-5 САМЫХ ДОРОГИХ КНИГ ===")
+print("\nТОП-5 самых дорогих книг")
 top_5 = df.nlargest(5, 'price')[['title', 'price', 'rating']]
 print(top_5.to_string(index=False))
 import matplotlib.pyplot as plt
