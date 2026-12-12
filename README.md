@@ -13,3 +13,15 @@
 
 **Инструменты:** SQL, SQLite.
 **Файл с решением:** [project_1_population.sql](project_1_population.sql)
+## 2. Анализ книг (Парсинг + Pandas + DataLens)
+
+**Задача:** Собрать данные о 1000 книгах с сайта books.toscrape.com, провести разведочный анализ и построить интерактивный дашборд.
+
+**Что сделано:**
+* Написан парсер на Python (requests + lxml) с пагинацией.
+* Очистка данных и анализ в Pandas (Jupyter Notebook).
+* Построен интерактивный дашборд в Yandex DataLens.
+
+**Инструменты:** Python, pandas, matplotlib, seaborn, DataLens.
+**Ссылка на проект:** [Папка с проектом](projects/project_2_books_parser)
+**Ссылка на дашборд:** [DataLens Dashboard](https://datalens.ru/o6w8yza8mn0m7-books-report?_share_link=org)
