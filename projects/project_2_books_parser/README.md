@@ -32,3 +32,4 @@
 
 * ## Интерактивный отчет
 * [Jupyter Notebook с анализом](books_analysis.ipynb)
+* https://datalens.ru/o6w8yza8mn0m7-books-report?_share_link=org
